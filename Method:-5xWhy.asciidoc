@@ -1,0 +1,45 @@
+### Method: 5xWhy
+
+## Concerning IT security
+
+1. **Why is IT security so important for people?**
+   Because sensitive data is stored and transmitted online.
+
+2. **Why is it necessary to protect sensitive data?**
+   Sensitive data can be stolen by criminals.
+
+3. **Why is it problematic if criminals have access to this data?**
+   Because stolen data can be used for criminal activities.
+
+4. **Why does data theft lead to serious problems?**
+   Because this can have financial losses, reputational damage and legal
+   consequences for those affected.
+
+5. **Why should negative consequences be avoided at all costs?**
+   Because security and trust in digital systems are fundamental to our modern
+   society and economy.
+   
+
+## Regarding a specific product / service
+
+1. ((*Why should a customer pay for a security app?*))
+   Because the app offers advance protection features that free alternatives often lack.
+
+2. ((*Why are advanced protection features important?*))
+   Because they provide more comprehensive protection, e.g. against cyber threats like viruses, phishing,                                       
+   attacks and data lacks.
+
+3. ((*Why is comprehensive protection against these threats necessary?*))
+   Because smartphone store personal data, finance information and passwords, which could be in risk.
+
+4. ((*Why is protecting this data so crucial?*))
+   Because data loss could lead to a loss of trust in digital services.
+
+5. ((*Why is it better to use a reliable, paid app?*))
+   Because paid apps often offer regular, better support and extended futures (updates etc.), ensuring a  
+   current and reliable security solution.
+
+ 
+## BRAINSTORMING AFTERWARDS
+
+As part of an attached brainstorming session, the method used let to the expansion of the safety aspect with a focus on health issues and physical integrity. IT security is only one aspect concerning security, so therefore the business area can be easily expanded by various security / safety / health services.
