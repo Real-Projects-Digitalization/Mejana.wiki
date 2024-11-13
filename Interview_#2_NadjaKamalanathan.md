@@ -25,6 +25,7 @@ Nein.
 
 Antwort:
 Zum einen Belästigungen, vor allem sexuelle, und zum anderen Diebstahl. Wenn mein Handy gestohlen werden würde, hätte ich auch Angst, da ich sonst total orientierungslos wäre.
+
 ---
 
 #### Frage 5: Welche Maßnahmen oder Vorkehrungen treffen Sie selbst, um sich in der Öffentlichkeit sicherer zu fühlen? Gibt es Dinge, die Ihnen in solchen Situationen besonders helfen?
@@ -38,6 +39,7 @@ Wenn ich irgendwo unterwegs bin oder mich unsicher fühle, rufe ich jemanden an.
 
 Antwort:
 Nein, bis jetzt noch nicht. Mein letzter Erste-Hilfe-Kurs ist schon vier Jahre her; seitdem habe ich ihn nicht aufgefrischt. Ich erinnere mich noch an die Inhalte, aber sicher bin ich mir nicht, eine 100 % richtige Ausführung leisten zu können. Dafür müsste ich mein Wissen diesbezüglich jetzt auffrischen, damit ich mich wohlfühle und sicher bin, dass ich alles richtig ausführen kann.
+
 ---
 
 #### Frage 7: Haben Sie sich schon einmal Gedanken darüber gemacht, wie schnell im Notfall Hilfe kommen könnte?
