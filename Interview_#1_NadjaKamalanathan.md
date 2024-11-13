@@ -81,4 +81,4 @@ Wenn, dann nur bei der Autofahrt bezüglich der Geschwindigkeitsgrenze.
 
 Antwort:
 Es hängt von den Informationen ab. Wenn die Informationen zur Verbesserung der persönlichen Sicherheit beitragen, stört es mich nicht, meine persönlichen Daten der App mitzuteilen. 
----
+
