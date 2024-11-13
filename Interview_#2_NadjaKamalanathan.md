@@ -58,6 +58,7 @@ Nein.
 
 Antwort:
 Ich denke schon, dass digitale Technologien einen positiven Einfluss auf die Sicherheit haben würden. Wie gesagt, verwende ich Tracking-Apps wie „Wo ist?“. Die App läuft immer im Hintergrund. Ich nutze sie jedoch nicht immer bzw. schaue mir die Standorte meiner Familie nicht täglich an, sondern nur bei Auslandsfahrten oder wenn sie sich nicht bei mir melden. Zudem sind in meinem Handy Notfallnummern hinterlegt.
+
 ---
 
 #### Frage 10: Würden Sie es als hilfreich empfinden, wenn Freunde oder Familie im Notfall sofort informiert würden?
