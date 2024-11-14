@@ -1,5 +1,3 @@
-### Fragen für das Interview
-
 #### Frage 1: Welche Rolle spielt für Sie die persönliche Sicherheit im Alltag, und was tun Sie aktiv dafür?
 
 Antwort:
