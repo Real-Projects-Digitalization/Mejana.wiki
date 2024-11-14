@@ -1,6 +1,4 @@
-### Fragen für das Interview
-
-#### Frage 1: Welche Rolle spielt für Sie die persönliche Sicherheit im Alltag, und was tun Sie aktiv dafür?
+1. Welche Rolle spielt für Sie die persönliche Sicherheit im Alltag, und was tun Sie aktiv dafür?
 
 Antwort:
 Sie spielt für mich eine sehr große Rolle. Ich bin ein Mensch, der ab 20 Uhr nicht mehr rausgeht, weil ich finde, dass die Sicherheit in der Dunkelheit gering ist. Falls ich jedoch nach draußen muss, versuche ich, andere Personen mitzunehmen, sodass ich nicht allein unterwegs bin. Mein Handy habe ich außerdem auch immer dabei, damit ich zur Not jemanden anrufen kann. Das sind Dinge, die ich aktiv für meine persönliche Sicherheit im Alltag tue.
