@@ -1,4 +1,4 @@
-# TAM SAM SOM - Team Mejana
+# TAM, SAM, SOM - Team Mejana
 
 ![abcd-4](https://github.com/user-attachments/assets/85494a33-be83-4fdb-b5aa-4de54f2f5403)
 ![abcd-0](https://github.com/user-attachments/assets/196ad643-b42e-4a29-87b4-e11184d7076d)
