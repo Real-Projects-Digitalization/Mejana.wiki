@@ -1,1 +1,1 @@
-[TAM SAM SOM.pdf](https://github.com/user-attachments/files/17893527/TAM.SAM.SOM.pdf)
+(https://github.com/Real-Projects-Digitalization/Mejana/blob/main/CREATE/TAM%20SAM%20SOM.pdf)
