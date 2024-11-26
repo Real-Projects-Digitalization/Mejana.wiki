@@ -36,4 +36,4 @@
 # IV. Zukunftswünsche und persönliche Ideen
 ## 4.1 Welche Hindernisse könnten Sie davon abhalten, eine Sicherheits-App regelmäßig zu nutzen?
 
- #### Antwort: Ein mögliches Hindernis wäre der Datenschutz. Mir ist der Datenschutz ein sehr wichtiger Aspekt. Die App sollte nich zukomples sein.
+ #### Antwort: Ein mögliches Hindernis wäre der Datenschutz. Mir ist der Datenschutz ein sehr wichtiger Aspekt. Die App sollte nich komplex sein.
