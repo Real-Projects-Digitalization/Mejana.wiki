@@ -23,9 +23,18 @@
 # III. App-Funktionen und Konkurrenz
 ## 3.1 Wenn Sie sich eine App vorstellen, die Ihre Sicherheit erhöht, was wären die wichtigsten Funktionen, die sie bieten sollte?
 
- #### Antwort: Eine App, die meine Sicherheit erhöht, sollte mehrere Funktionen bieten.  Eine wichtige wäre ein Live-Tracking, das Freunden ermöglicht, meinen Weg zu verfolgen, wenn ich alleine unterwegs bin, insbesondere nachts oder in unsicheren Gegenden. Zusätzlich sollte die App einen schnellen Zugriff auf Notrufnummern bieten.
+ #### Antwort: Eine App, die meine Sicherheit erhöht, sollte einen schnellen Zugriff auf Notrufnummern bieten. 
 
 ## 3.2 Gibt es Sicherheitsbedürfnisse, die Sie mit bestehenden Lösungen (Apps, Geräte, Dienste) bisher nicht erfüllen konnten?
 
- #### Antwort:   
+ #### Antwort: Ja, eine wäre zum Beispiel in der schnellen und automatisierten Erkennung von Notfällen. Viele Apps erfordern, dass man manuell einen Notruf auslöst, was in manchen Situationen, wie bei einem Unfall oder einem plötzlichen Angriff, nicht immer möglich ist.
+
+## 3.3 Wenn Sie an die perfekte Sicherheits-App denken: Welche Features, Tools oder Lösungen würden Sie sich wünschen, die bisher noch nicht existieren?
+
+ #### Antwort: Zum einen wäre es hilfreich, wenn die App eine automatische Gefahrenerkennung integriert hätte. Ein weiteres wichtiges Feature wäre die Möglichkeit, die App auch offline nutzen zu können
+
+# IV. Zukunftswünsche und persönliche Ideen
+## 4.1 Welche Hindernisse könnten Sie davon abhalten, eine Sicherheits-App regelmäßig zu nutzen?
+
+ #### Antwort: Ein mangelndes Vertrauen in die Zuverlässigkeit der App wäre ein hinderniss für mich. 
 
