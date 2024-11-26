@@ -1,7 +1,7 @@
 # I. Erlebnise
 ## 1.1 Wie definieren Sie Sicherheit in Ihrem persönlichen Alltag?
 
- ####  Antwort: Sicherheit bedeutet für mich vor allem, ein Gefühl der Kontrolle und Stabilität zu haben. Technische Hilfsmittel wie Apps oder Überwachungskameras können dieses Gefühl verstärken.
+ ####  Antwort: Sicherheit bedeutet für mich vor allem, ein Gefühl der Kontrolle und Stabilität zu haben. Ich denke Überwachungskameras können dieses Gefühl verstärken.
 
 ## 1.2 Welche Erfahrungen haben Sie in der Vergangenheit gemacht, in denen Sie sich unsicher oder bedroht gefühlt haben und welche Gefühlslage hat das hervorgerufen?
 
