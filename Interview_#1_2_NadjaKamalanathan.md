@@ -24,18 +24,23 @@ Außerdem haben mir einige Männer mehrfach hinterhergerufen, während ich nacht
 (Bitte beschreiben Sie diese Bereiche und Ihre Gedanken dazu.)  
 
 Diebstahl auf Reisen, zum Beispiel: Manchmal bin ich eine Person, die ihre Sachen nicht immer im Blick hat. Ich würde es vermutlich erst sehr spät bemerken, wenn mir jemand meinen Geldbeutel stehlen würde.
+
 ---
+
 ## II. Reaktionen und Verhaltensweisen
 
 ### 2.1 Wieso, weshalb, warum hatten Sie wegen … ein Gefühl der Unsicherheit bzw. Angst?  
 (Auf persönliche Erfahrungen näher eingehen)
 
 Ich glaube, meine Angst wird teilweise durch Geschichten, Nachrichten oder Hinweise meiner Eltern beeinflusst. Manchmal habe ich Angst, dass niemand da ist, um mir zu helfen, wenn ich nach Hilfe rufe, da ich in einem Dorf wohne. Oft bin ich abends die Einzige auf den Straßen, wenn ich nach Hause gehe. Zudem denke ich jedes Mal, dass mir eher etwas passieren könnte, weil ich in einem Dorf wohne und nicht in einer Stadt.
+
 ---
+
 ### 2.2 Eventuell durch spontane Fragen ergänzen  
 /
 
 ---
+
 ## III. App-Funktionen und Konkurrenz
 
 ### 3.1 Wenn Sie sich eine App vorstellen, die Ihre Sicherheit erhöht, was wären die wichtigsten Funktionen, die sie bieten sollte?  
@@ -45,17 +50,23 @@ Standort und Tracking: Eine Funktion, die es ermöglicht, meinen Standort in Ech
 Benachrichtigungen: Automatische Benachrichtigungen, die an ausgewählte Personen (z. B. meine Eltern) gesendet werden können, wenn ich sicher Zuhause angekommen bin.
 Notruf- oder Panik-Taste: Eine Taste, mit der ich schnell und einfach meine Notfallkontakte kontaktieren oder einen Notruf absetzen kann.
 Standortbasierte Sicherheitsfunktion: Eine Funktion, die auf Großveranstaltungen wie Konzerten oder dem Oktoberfest anzeigt, wo sich das nächste Sicherheitspersonal oder ein Mitarbeiter vor Ort befindet.
+
 ---
+
 ### 3.2 Gibt es Sicherheitsbedürfnisse, die Sie mit bestehenden Lösungen (Apps, Geräte, Dienste) bisher nicht erfüllen konnten?  
 (Welche Lücken sehen Sie, und wie könnten diese geschlossen werden?)  
 
 Ich nutze Sicherheitsdienste nicht wirklich, deshalb kann ich sie auch nicht beurteilen. Allerdings würde ich mir eine einfach zu bedienende, kompakte App wünschen, die alle Funktionen bietet, die das Sicherheitsgefühl verstärken. Am besten sollte die App unauffällig im Hintergrund laufen, ohne dabei aufdringlich zu sein.
+
 ---
+
 ### 3.3 Wenn Sie an die perfekte Sicherheits-App denken: Welche Features, Tools oder Lösungen würden Sie sich wünschen, die bisher noch nicht existieren?  
 (Bitte schildern Sie Ihre Ideen, auch wenn sie futuristisch oder ungewöhnlich erscheinen.)
 
 Mir fällt hierbei leider nichts ein.
+
 ---
+
 ## IV. Zukunftswünsche und persönliche Ideen
 
 ### 4.1 Welche Hindernisse könnten Sie davon abhalten, eine Sicherheits-App regelmäßig zu nutzen?  
