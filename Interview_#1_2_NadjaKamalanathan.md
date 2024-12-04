@@ -7,6 +7,7 @@
 
 Das Gefühl, sicher zu sein. Dinge wie zum Beispiel nicht ständig nach hinten schauen oder permanent auf die Umgebung achten zu müssen, beeinflussen dieses Gefühl. Auch das Handy und die Anwesenheit anderer Menschen wirken sich auf mein Sicherheitsgefühl aus.
 ---
+
 ### 1.2 Welche Erfahrungen haben Sie in der Vergangenheit gemacht, in denen Sie sich unsicher oder bedroht gefühlt haben und welche Gefühlslage hat das hervorgerufen?  
 (Denken Sie an verschiedene Umgebungen wie Arbeit, Freizeit, Reisen, oder bestimmte Tageszeiten und wie Sie dabei reagiert haben.)
 
