@@ -6,6 +6,7 @@
 (Bitte beschreiben Sie, was Sicherheit für Sie bedeutet und welche Faktoren dieses Gefühl beeinflussen.)
 
 Das Gefühl, sicher zu sein. Dinge wie zum Beispiel nicht ständig nach hinten schauen oder permanent auf die Umgebung achten zu müssen, beeinflussen dieses Gefühl. Auch das Handy und die Anwesenheit anderer Menschen wirken sich auf mein Sicherheitsgefühl aus.
+
 ---
 
 ### 1.2 Welche Erfahrungen haben Sie in der Vergangenheit gemacht, in denen Sie sich unsicher oder bedroht gefühlt haben und welche Gefühlslage hat das hervorgerufen?  
@@ -16,7 +17,9 @@ Ich wurde dieses Jahr von einem betrunkenen Mann auf dem Oktoberfest belästigt,
 Einmal war ich am Bahnhof, saß allein auf einer Bank und wartete auf meinen Zug. Gegenüber von mir saß ein leicht betrunkener Mann, der versuchte, mit mir zu sprechen. In dem Moment hatte ich meine Kopfhörer auf und habe ihn deshalb ignoriert. Irgendwann kam der Mann langsam auf mich zu, fasste meine Hand und fragte mich etwas. Ich habe ihn daraufhin gebeten, wegzugehen, und er ist anschließend gegangen. In dieser Situation fühlte ich mich ängstlich und ein bisschen bedroht.
 
 Außerdem haben mir einige Männer mehrfach hinterhergerufen, während ich nachts auf dem Weg nach Hause war. Meistens ignoriere ich das, aber sobald ich Angst bekomme, rufe ich jemanden mit meinem Handy an.
+
 ---
+
 ### 1.3 Gibt es Bereiche in Ihrem Leben, in denen Sie sich trotz bestehender Sicherheitsmaßnahmen nicht ausreichend geschützt fühlen?  
 (Bitte beschreiben Sie diese Bereiche und Ihre Gedanken dazu.)  
 
