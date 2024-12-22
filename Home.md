@@ -7,4 +7,6 @@
   The folder structure is organized based on the lecture content. Submissions for each respective phase are located in the corresponding folder.
 
 - **Interview Results**  
-  Results from both rounds of interviews are available as separate wiki pages, accessible from the menu on the right-hand side.
+  Results from both rounds of interviews are available as separate wiki pages, accessible from the menu on the right-hand side. The following naming convention was used for this: Interview_Round_Number_FirstName_LastName
+
+
