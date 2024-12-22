@@ -1,5 +1,3 @@
-# Fragebogen Runde 2
-
 ## I. Erlebnisse
 
 ### 1.1 Wie definieren Sie Sicherheit in Ihrem persönlichen Alltag?  
